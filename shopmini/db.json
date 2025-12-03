@@ -1,0 +1,66 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Áo thun ReactJS",
+      "price": 250000,
+      "image": "https://dummyimage.com/150x150/000/fff.png&text=Áo+thun"
+    },
+    {
+      "id": "2",
+      "name": "Quần jean JS",
+      "price": 450000,
+      "image": "https://dummyimage.com/150x150/007bff/fff.png&text=Quần+jean"
+    },
+    {
+      "id": "3",
+      "name": "Giày sneakers NodeJS",
+      "price": 750000,
+      "image": "https://dummyimage.com/150x150/28a745/fff.png&text=Giày+sneakers"
+    },
+    {
+      "id": "4",
+      "name": "Mũ lưỡi trai VueJS",
+      "price": 150000,
+      "image": "https://dummyimage.com/150x150/ffc107/000.png&text=Mũ+lưỡi+trai"
+    },
+    {
+      "id": "5",
+      "name": "Áo khoác Angular",
+      "price": 550000,
+      "image": "https://dummyimage.com/150x150/dc3545/fff.png&text=Áo+khoác"
+    },
+    {
+      "id": "6",
+      "name": "Túi xách Python",
+      "price": 350000,
+      "image": "https://dummyimage.com/150x150/6f42c1/fff.png&text=Túi+xách"
+    },
+    {
+      "id": "7",
+      "name": "Đồng hồ Ruby",
+      "price": 950000,
+      "image": "https://dummyimage.com/150x150/e83e8c/fff.png&text=Đồng+hồ"
+    },
+    {
+      "id": "8",
+      "name": "Kính mát PHP",
+      "price": 200000,
+      "image": "https://dummyimage.com/150x150/20c997/fff.png&text=Kính+mát"
+    }
+  ],
+  "users": [
+    {
+      "id": "a1cd",
+      "name": "Đỗ Hải Đăng",
+      "email": "haidangdo10122004@gmail.com",
+      "password": "aevip123"
+    },
+    {
+      "id": "84e3",
+      "name": "Haidang",
+      "email": "dohaidang10122004@gmail.com",
+      "password": "123"
+    }
+  ]
+}
